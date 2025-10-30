@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Boxes - Screening Task</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Interactive Boxes — Frontend Task</h1>
+      <p class="subtitle">Click any box to expand and reveal options (colors, sizes).</p>
+    </header>
+
+    <section class="boxes">
+      <div class="box" data-index="1">
+        <div class="box-top">
+          <h2>Box 1</h2>
+          <p class="desc">Top section</p>
+        </div>
+        <div class="box-content" aria-hidden="true">
+          <div class="options">
+            <div class="option-group">
+              <label>Colors</label>
+              <div class="colors">
+                <button class="color" data-color="Red" aria-label="Red color"></button>
+                <button class="color" data-color="Blue" aria-label="Blue color"></button>
+                <button class="color" data-color="Green" aria-label="Green color"></button>
+              </div>
+            </div>
+            <div class="option-group">
+              <label>Sizes</label>
+              <div class="sizes">
+                <button class="size" data-size="Small">Small</button>
+                <button class="size" data-size="Medium">Medium</button>
+                <button class="size" data-size="Large">Large</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="box" data-index="2">
+        <div class="box-top">
+          <h2>Box 2</h2>
+          <p class="desc">Middle section</p>
+        </div>
+        <div class="box-content" aria-hidden="true">
+          <div class="options">
+            <div class="option-group">
+              <label>Colors</label>
+              <div class="colors">
+                <button class="color" data-color="Orange" aria-label="Orange color"></button>
+                <button class="color" data-color="Purple" aria-label="Purple color"></button>
+                <button class="color" data-color="Gray" aria-label="Gray color"></button>
+              </div>
+            </div>
+            <div class="option-group">
+              <label>Sizes</label>
+              <div class="sizes">
+                <button class="size" data-size="Small">Small</button>
+                <button class="size" data-size="Large">Large</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="box" data-index="3">
+        <div class="box-top">
+          <h2>Box 3</h2>
+          <p class="desc">Bottom section</p>
+        </div>
+        <div class="box-content" aria-hidden="true">
+          <div class="options">
+            <div class="option-group">
+              <label>Colors</label>
+              <div class="colors">
+                <button class="color" data-color="Pink" aria-label="Pink color"></button>
+                <button class="color" data-color="Teal" aria-label="Teal color"></button>
+                <button class="color" data-color="Brown" aria-label="Brown color"></button>
+              </div>
+            </div>
+            <div class="option-group">
+              <label>Sizes</label>
+              <div class="sizes">
+                <button class="size" data-size="Medium">Medium</button>
+                <button class="size" data-size="Large">Large</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+      <p class="note">This is a simple project for the Proveway screening task. Built with HTML, CSS, and vanilla JavaScript.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
